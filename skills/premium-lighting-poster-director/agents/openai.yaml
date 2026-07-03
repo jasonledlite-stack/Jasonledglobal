@@ -1,0 +1,4 @@
+interface:
+  display_name: "Premium Lighting Poster Director"
+  short_description: "Create premium North American LED lighting poster prompts."
+  default_prompt: "Use $premium-lighting-poster-director to create premium commercial poster prompts from my LED product images."
